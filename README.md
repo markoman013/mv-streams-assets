@@ -1,2 +1,2 @@
 # MV Streams Assets
-Avatars, backgrounds, collections images, etc. 
+Avatars, backgrounds, collections images, formatters, templates, etc. 
