@@ -43,7 +43,3 @@ Custom stream formatters for [AIOStreams](https://github.com/Viren070/AIOStreams
 | Message | ℹ | Notes from the addon |
 
 Lines with nothing to show are hidden.
-
-## Versions
-
-Each formatter has its own `CHANGELOG.md` with the changes in every version.
