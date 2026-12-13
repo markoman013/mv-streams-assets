@@ -18,7 +18,7 @@ Custom stream formatters for [AIOStreams](https://github.com/Viren070/AIOStreams
 
 ## What it shows
 
-**Name line icons** (the same in both formatters):
+**Name line icons** (same in both formatters):
 
 | Icon | Meaning |
 |---|---|
