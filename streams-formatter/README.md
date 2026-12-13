@@ -17,13 +17,19 @@ Custom stream formatters for [AIOStreams](https://github.com/Viren070/AIOStreams
 
 ## What it shows
 
-**Name line:** stream type, cache status, library/preload status, resolution and quality.
+**Name line icons:**
 
-```
-⚡☁️   1080ᴘ   WEB-DL
-```
+| Icon | Meaning |
+|---|---|
+| ⚡ | Cached on your debrid service |
+| ⏳ | Not cached yet |
+| 🏴‍☠️⁽ᵖ²ᵖ⁾ | P2P torrent |
+| 🌐⁽ʷᵉᵇ⁾ | Direct web link |
+| ☁️ | Already in your debrid library |
+| 🔄 | Preloading |
+| ⬇️ | Needs downloading first |
 
-**Description lines:**
+**Description lines icons:**
 
 | Line | MV BW icon | Shows |
 |---|---|---|
@@ -37,18 +43,6 @@ Custom stream formatters for [AIOStreams](https://github.com/Viren070/AIOStreams
 | Message | ℹ | Notes from the addon |
 
 Lines with nothing to show are hidden.
-
-## Name line icons
-
-| Icon | Meaning |
-|---|---|
-| ⚡ | Cached on your debrid service |
-| ⏳ | Not cached yet |
-| 🏴‍☠️⁽ᵖ²ᵖ⁾ | P2P torrent |
-| 🌐⁽ʷᵉᵇ⁾ | Direct web link |
-| ☁️ | Already in your debrid library |
-| 🔄 | Preloading |
-| ⬇️ | Needs downloading first |
 
 ## Versions
 
