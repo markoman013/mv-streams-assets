@@ -1,0 +1,22 @@
+name: Suggestion
+description: Ideas for new features or changes
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: formatter
+    attributes:
+      label: Which formatter?
+      options:
+        - MV BW Formatter
+        - MV Emoji Formatter
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like added or changed, and why?
+    validations:
+      required: true
