@@ -1,7 +1,6 @@
 name: MV BW Formatter
-description: Report a problem with the MV BW Formatter
+description: Report a problem or suggest an idea for the MV BW Formatter
 title: "[MV BW] "
-labels: ["bug"]
 body:
   - type: markdown
     attributes:
@@ -11,6 +10,8 @@ body:
     attributes:
       label: Formatter version
       placeholder: "1.0.0"
+    validations:
+      required: true
   - type: dropdown
     id: app
     attributes:
@@ -43,8 +44,7 @@ body:
   - type: textarea
     id: problem
     attributes:
-      label: What's wrong?
-      description: What you see, and what you expected to see instead.
+      label: Describe your issue or suggestion
     validations:
       required: true
   - type: textarea
