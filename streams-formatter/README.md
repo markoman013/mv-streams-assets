@@ -26,7 +26,7 @@ Custom stream formatters for [AIOStreams](https://github.com/Viren070/AIOStreams
 | ⏳ | Not cached yet |
 | 🏴‍☠️⁽ᵖ²ᵖ⁾ | P2P torrent |
 | 🌐⁽ʷᵉᵇ⁾ | Direct web link |
-| ⁽ⁿᶻᵇ⁾ | Usenet |
+| ⚡⁽ⁿᶻᵇ⁾ | Usenet |
 | ☁️ | Already in your debrid library |
 | 🔄 | Preloading |
 | ⬇️ | Needs downloading first |
