@@ -12,7 +12,7 @@ Custom stream formatters for [AIOStreams](https://github.com/Viren070/AIOStreams
 **Easiest:** install from the AIOStreams Community page. Updates arrive automatically.
 
 - [MV B&W Formatter on AIOStreams Community](https://community.aiostreams.org/i/mq5hf1aj96/mv-formatter)
-- MV Emoji Formatter on AIOStreams Community *(coming soon)*
+- [MV Emoji Formatter on AIOStreams Community]()
 
 **Manually:** open the formatter's `.json` file, copy the `name` and `description` values, and paste them into AIOStreams under **Formatter → Custom**. You can also use them with other addons that allow formatters outside of AIOStreams.
 
