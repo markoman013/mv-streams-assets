@@ -5,7 +5,7 @@ labels: ["bug"]
 body:
   - type: markdown
     attributes:
-      value: Thanks for reporting! A screenshot and the stream's filename help the most.
+      value: Thanks for reporting! Please add all details below to help troubleshooting.
   - type: input
     id: version
     attributes:
@@ -22,6 +22,18 @@ body:
     validations:
       required: true
   - type: input
+    id: other-app
+    attributes:
+      label: Other app
+      description: Only if you picked Other above.
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      placeholder: "e.g. 1.2.3"
+    validations:
+      required: true
+  - type: input
     id: device
     attributes:
       label: Device
@@ -35,13 +47,13 @@ body:
       description: What you see, and what you expected to see instead.
     validations:
       required: true
-  - type: input
-    id: filename
-    attributes:
-      label: Stream filename
-      description: If it's about one stream, its full filename.
   - type: textarea
     id: screenshots
     attributes:
       label: Screenshots
       description: Drag images in here.
+  - type: input
+    id: filename
+    attributes:
+      label: Stream filename
+      description: If it's about one stream, its full filename.
