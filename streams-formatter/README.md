@@ -38,7 +38,7 @@ Custom stream formatters for [AIOStreams](https://github.com/Viren070/AIOStreams
 | Title | ✎ | 📝 | Title, country, season/episode |
 | Video | ✦ | 📺 | HDR / DV / IMAX tags, codec |
 | Audio | ♫ | 🔊 | Audio tags and channels |
-| Size | ◈ | 💾 | File size, folder size (❖ / 📦), bitrate |
+| Size | ◈ / ❖ | 💾 / 📦 | File size, folder size (❖ / 📦), bitrate |
 | Languages | ⛿ | 🌍 | Audio languages and subtitles (forced, SDH, dub marked) |
 | Edition | ☆ | ⭐ | Director's Cut, Extended, IMAX, SeaDex best release and more |
 | Source | » | 📡 | Addon, release group, P2P seeders (❦ / 🌱) |
